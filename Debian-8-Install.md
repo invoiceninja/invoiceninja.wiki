@@ -39,7 +39,7 @@ Now lets install php and nginx our webserver. I have choosen PHP version 7.1
 Install composer which manages the install of Invoice Ninja
 
 
-curl -sS https://getcomposer.org/installer | php
+curl -sS  | php
 
 `sudo mv composer.phar /usr/local/bin/composer`
 
@@ -56,7 +56,7 @@ cd to your install location
 
 Now edit your user file for php-fpm
 
-`nano /etc/php/7.1/fpm/pool.d/www.conf`
+`nano /etc/php/7.1/fpm/pool.d/`
 
 In that file find 
 
@@ -132,7 +132,7 @@ server {
 
         fastcgi_split_path_info ^(.+\.php)(/.+)$;
 
-        fastcgi_pass unix:/var/run/php-fpm.sock;
+        fastcgi_pass ;
 
         fastcgi_index index.php;
 
@@ -163,7 +163,7 @@ server {
 
     add_header Strict-Transport-Security max-age=2592000;
 
-    rewrite ^ https://$server_name$request_uri? permanent;
+    rewrite ^ ? permanent;
 
 }
 
@@ -189,6 +189,17 @@ Now Invoice Ninja and the WebServer are configured to only allow https. In the f
 `openssl req -new -key ininja.key -out ininja.csr`
 
 `openssl x509 -req -days 365 -in ininja.csr -signkey ininja.key -out ininja.crt`
+
+Set correct permissions:
+
+`chown -R www-data:www-data -R /yourinstallpath`
+
+`cd /path/to/ninja/install`
+
+`chmod -R 755 storage`
+
+`sudo chown -R www-data:www-data storage bootstrap public/logo`
+
 
 Ok lets see if this all works
 
