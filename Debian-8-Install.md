@@ -39,7 +39,7 @@ Now lets install php and nginx our webserver. I have choosen PHP version 7.1
 Install composer which manages the install of Invoice Ninja
 
 
-curl -sS  | php
+curl -sS https://getcomposer.org/installer | php
 
 `sudo mv composer.phar /usr/local/bin/composer`
 
@@ -192,13 +192,13 @@ Now Invoice Ninja and the WebServer are configured to only allow https. In the f
 
 Set correct permissions:
 
-`chown -R www-data:www-data -R /yourinstallpath`
+`chown -R  -R /yourinstallpath`
 
 `cd /path/to/ninja/install`
 
 `chmod -R 755 storage`
 
-`sudo chown -R www-data:www-data storage bootstrap public/logo`
+`sudo chown -R  storage bootstrap public/logo`
 
 
 Ok lets see if this all works
