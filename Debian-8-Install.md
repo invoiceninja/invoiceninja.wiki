@@ -39,11 +39,13 @@ Now lets install php and nginx our webserver. I have choosen PHP version 7.1
 Install composer which manages the install of Invoice Ninja
 
 
-`curl -sS  | php`
+curl -sS https://getcomposer.org/installer | php
+
 `sudo mv composer.phar /usr/local/bin/composer`
 
 
 Installing Invoice Ninja:
+
 Choose a location for your invoice ninja install. I choose to install it in my user's home folder.
 
 cd to your install location
@@ -54,13 +56,13 @@ cd to your install location
 
 Now edit your user file for php-fpm
 
-nano /etc/php/7.1/fpm/pool.d/
+`nano /etc/php/7.1/fpm/pool.d/www.conf`
 
 In that file find 
 
 listen = /var/run/php-....
 
-and change it to this if it already that then no problem.
+and change it to this, if it already the same, continue.
 
 
 `listen = /var/run/php-fpm.sock`
@@ -72,71 +74,100 @@ Next edit the Invoice Ninja config of your site.
 
 `touch **yoursitename**`
 
-Example:
+Example:   `touch ninja.com or ninja.home`
 
-touch ninja.com or ninja.home
-
-
-**nano yoursitename**
+`nano yoursitename`
 
 
-Copy the contents below. MAKE SURE TO EDIT THE STUFF IN BOLD. We will make the certificates in the next step just edit the name or path if you want.
+Copy the contents below. We will make the certificates in the next step just edit the name or path if you want.
+
+MAKE SURE TO EDIT THE FOLLOWING
+
+Replace yoursite with yourstie. Example ninja.myface.home
+
+Replace the root path with your install folder /public
+
+server {
+
+    listen 443 default;
+
+    server_name yoursite;
+
+    ssl on;
+
+    ssl_certificate     /etc/nginx/ssl/ininja.crt;
+
+    ssl_certificate_key /etc/nginx/ssl/ininja.key;
+
+    ssl_session_timeout 5m;
+
+    ssl_ciphers               'AES128+EECDH:AES128+EDH:!aNULL';
+
+    ssl_protocols              TLSv1 TLSv1.1 TLSv1.2;
+
+    ssl_prefer_server_ciphers on;
+
+    root /home/user/invoice-ninja/public;
+
+    index index.html index.htm index.php;
+
+    charset utf-8;
+
+    location / {
+
+        try_files $uri $uri/ /index.php?$query_string;
+
+    }
+    location = /favicon.ico { access_log off; log_not_found off; }
+
+    location = /robots.txt  { access_log off; log_not_found off; }
+
+    access_log  /var/log/nginx/ininja.access.log;
+
+    error_log   /var/log/nginx/ininja.error.log;
+
+    sendfile off;
+
+    location ~ \.php$ {
+
+        fastcgi_split_path_info ^(.+\.php)(/.+)$;
+
+        fastcgi_pass unix:/var/run/php-fpm.sock;
+
+        fastcgi_index index.php;
+
+        include fastcgi_params;
+
+        fastcgi_param SCRIPT_FILENAME $document_root$fastcgi_script_name;
+
+        fastcgi_intercept_errors off;
+
+        fastcgi_buffer_size 16k;
+
+        fastcgi_buffers 4 16k;
+
+    }
+    location ~ /\.ht {
+
+        deny all;
+
+    }
+
+}
+
+server {
+
+    listen      80;
+
+    server_name yoursite;
+
+    add_header Strict-Transport-Security max-age=2592000;
+
+    rewrite ^ https://$server_name$request_uri? permanent;
+
+}
 
 
-`server {`
-    `listen      443 default;`
-    `server_name **sitename**;`
-
-    `ssl on;`
-    `ssl_certificate     **/etc/nginx/ssl/ininja.crt;**`
-    `ssl_certificate_key **/etc/nginx/ssl/ininja.key;**`
-    `ssl_session_timeout 5m;`
-
-    `ssl_ciphers               'AES128+EECDH:AES128+EDH:!aNULL';`
-    `ssl_protocols              TLSv1 TLSv1.1 TLSv1.2;`
-    `ssl_prefer_server_ciphers on;`
-
-    `root **/home/ajay/invoice-ninja/public**;`
-
-    `index index.html index.htm index.php;`
-
-    `charset utf-8;`
-
-    `location / {`
-        `try_files $uri $uri/ /index.php?$query_string;`
-    `}`
-
-    `location = /favicon.ico { access_log off; log_not_found off; }`
-    `location = /robots.txt  { access_log off; log_not_found off; }`
-
-    `access_log  /var/log/nginx/ininja.access.log;`
-    `error_log   /var/log/nginx/ininja.error.log;`
-
-    `sendfile off;`
-
-    `location ~ \.php$ {`
-        `fastcgi_split_path_info ^(.+\.php)(/.+)$;`
-        `fastcgi_pass ;`
-        `fastcgi_index index.php;`
-        `include fastcgi_params;`
-        `fastcgi_param SCRIPT_FILENAME $document_root$fastcgi_script_name;`
-        `fastcgi_intercept_errors off;`
-        `fastcgi_buffer_size 16k;`
-        `fastcgi_buffers 4 16k;`
-    `}`
-
-    `location ~ /\.ht {`
-        `deny all;`
-    `}`
-`}`
-
-`server {`
-    `listen      80;`
-    `server_name **sitename**;`
-
-    `add_header Strict-Transport-Security max-age=2592000;`
-    `rewrite ^ ? permanent;`
-`}`
 
 
 If you notice, this file is created in the sites-available folder. But there is a sites-enabled folder, so we will link this file to that folder.
