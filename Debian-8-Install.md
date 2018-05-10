@@ -2,58 +2,86 @@
 
 Deploy Invoice Ninja On Debian 8 Securely:
 
+
 Login as root:
 Update and install dependencies:
 
-`apt-get update && sudo apt-get -y upgrade`
+
+`apt-get update && apt-get -y upgrade`
 
 `apt-get install python-software-properties git curl openssl mariadb-server`
 
-Secure the install, read the questions asked and reply Y all of them in most cases. Remember the password you set.
+Now lets secure the database, read the questions asked and reply Y to all of them in most cases. Remember the password you set.
+
 `mysql_secure_installation`
+
 
 Lets create the database for Invoice Ninja:
 
 `mysql -uroot -p`
+
 `CREATE DATABASE invoiceNinja;`
+
 `CREATE USER 'ninja'@'localhost' IDENTIFIED BY 'ninja';`
+
 `GRANT ALL PRIVILEGES ON `invoiceNinja`.* TO 'ninja'@'localhost';`
+
 `FLUSH PRIVILEGES;`
+
 `exit`
 
-Now lets install php and nginx our webserver. I have choosen version 7.1
+
+Now lets install php and nginx our webserver. I have choosen PHP version 7.1
 
 `apt-get install nginx php7.1 php7.1-fpm php7.1-cli php7.1-mcrypt php7.1-gd php7.1-curl php7.1-common php7.1-gmp php7.1-json php7.1-zip php7.1-xml php7.1-readline php7.1-opcache php7.1-mysql php7.1-mbstring`
 
+
 Install composer which manages the install of Invoice Ninja
 
-`curl -sS https://getcomposer.org/installer | php`
+
+`curl -sS  | php`
 `sudo mv composer.phar /usr/local/bin/composer`
+
 
 Installing Invoice Ninja:
 Choose a location for your invoice ninja install. I choose to install it in my user's home folder.
+
 cd to your install location
 
-`git clone https://github.com/hillelcoren/invoice-ninja.git ninja`
+`git clone  ninja`
 
 `composer install --no-dev -o`
 
 Now edit your user file for php-fpm
-nano /etc/php/7.1/fpm/pool.d/www.conf
+
+nano /etc/php/7.1/fpm/pool.d/
 
 In that file find 
+
 listen = /var/run/php-....
+
 and change it to this if it already that then no problem.
+
+
 `listen = /var/run/php-fpm.sock`
+
 
 Next edit the Invoice Ninja config of your site.
 
-cd /etc/nginx/sites-available
-touch **yoursitename**
+`cd /etc/nginx/sites-available`
+
+`touch **yoursitename**`
+
 Example:
+
 touch ninja.com or ninja.home
-nano yoursitename
+
+
+**nano yoursitename**
+
+
 Copy the contents below. MAKE SURE TO EDIT THE STUFF IN BOLD. We will make the certificates in the next step just edit the name or path if you want.
+
 
 `server {`
     `listen      443 default;`
@@ -88,7 +116,7 @@ Copy the contents below. MAKE SURE TO EDIT THE STUFF IN BOLD. We will make the c
 
     `location ~ \.php$ {`
         `fastcgi_split_path_info ^(.+\.php)(/.+)$;`
-        `fastcgi_pass unix:/var/run/php-fpm.sock;`
+        `fastcgi_pass ;`
         `fastcgi_index index.php;`
         `include fastcgi_params;`
         `fastcgi_param SCRIPT_FILENAME $document_root$fastcgi_script_name;`
@@ -107,8 +135,9 @@ Copy the contents below. MAKE SURE TO EDIT THE STUFF IN BOLD. We will make the c
     `server_name **sitename**;`
 
     `add_header Strict-Transport-Security max-age=2592000;`
-    `rewrite ^ https://$server_name$request_uri? permanent;`
+    `rewrite ^ ? permanent;`
 `}`
+
 
 If you notice, this file is created in the sites-available folder. But there is a sites-enabled folder, so we will link this file to that folder.
 
@@ -117,16 +146,23 @@ If you notice, this file is created in the sites-available folder. But there is 
 Now Invoice Ninja and the WebServer are configured to only allow https. In the file above under listen 443 we made references to certificates. Let us create those certificates now.
 
 `mkdir -p /etc/nginx/ssl`
+
 `cd /etc/nginx/ssl`
+
 `openssl genrsa -des3 -passout pass:x -out ininja.pass.key 2048`
+
 `openssl rsa -passin pass:x -in ininja.pass.key -out ininja.key`
+
 `rm ininja.pass.key`
+
 `openssl req -new -key ininja.key -out ininja.csr`
+
 `openssl x509 -req -days 365 -in ininja.csr -signkey ininja.key -out ininja.crt`
 
 Ok lets see if this all works
 
 `service php7.1-fpm restart`
+
 `service nginx restart`
 
 If you can restart those services then you are up and running securely!! 
