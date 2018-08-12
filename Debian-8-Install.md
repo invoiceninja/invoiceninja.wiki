@@ -185,7 +185,7 @@ Now Invoice Ninja and the WebServer are configured to only allow https. In the f
 
 `openssl x509 -req -days 365 -in ininja.csr -signkey ininja.key -out ininja.crt`
 
-Set correct permissions:
+## Set correct permissions for Invoice Ninja:
 
 `cd /path/to/ninja/install`
 
