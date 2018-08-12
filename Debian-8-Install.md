@@ -43,7 +43,7 @@ Choose a location for your invoice ninja install. I choose to install it in my u
 
 cd to your install location then
 
-`git clone https://github.com/hillelcoren/invoice-ninja.git ninja`
+`git clone https://github.com/hillelcoren/invoice-ninja.git ninja && cd ninja`
 
 `composer install --no-dev -o`
 
