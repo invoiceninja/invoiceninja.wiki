@@ -1,5 +1,3 @@
-**Invoice Ninja 2.0**
-
 # Installation.
 
 * Download the release [here](https://github.com/invoiceninja/invoiceninja/releases/download/v5.0-release/invoiceninja.zip)
