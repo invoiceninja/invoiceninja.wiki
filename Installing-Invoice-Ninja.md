@@ -6,7 +6,7 @@
 * Configure your MySQL database, Mail server and other fields and click on Setup.
 * Done!!!
 
-> Invoice Ninja 2.0 requires at least PHP 7.3, MySQL / MariaDB 
+> Invoice Ninja requires at least PHP 7.3, MySQL / MariaDB Server
 
 ###  Example nginx config
 
