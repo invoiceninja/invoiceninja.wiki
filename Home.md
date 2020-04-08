@@ -5,3 +5,4 @@ Please add anything you think may be helpful to others, we'll try to organize as
 Self Hosting Install Instructions: <br>
 1. [Debian 8 (Jessie)](https://github.com/invoiceninja/invoiceninja/wiki/Debian-8-Install) <br>
 2. [FreeNAS 11.2 (FreeBSD)](https://github.com/invoiceninja/invoiceninja/wiki/FreeNAS-11.2-(FreeBSD)) <br>
+3. [New ! V2 install](https://github.com/invoiceninja/invoiceninja/wiki/Installing-Invoice-Ninja) <br>
