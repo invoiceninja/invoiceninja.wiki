@@ -1,0 +1,1 @@
+Need more information? Please see our full documentation [here](https://invoiceninja.github.io)
