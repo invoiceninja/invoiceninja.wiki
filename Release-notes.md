@@ -37,4 +37,6 @@ Hopefully this should not happen, however it the app does get into a bad state t
 
 Then call the web url https://yourdomain/update?secret=secret
 
-this web url will perform the post update steps and correct the app state.
+This web url will perform the post update steps and correct the app state.
+
+More a more detailed breakdown into this release, you can check the commits [here](https://github.com/invoiceninja/invoiceninja/releases/tag/v5.3.74)
