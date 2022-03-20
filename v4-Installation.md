@@ -157,9 +157,9 @@ http {
 
 
 
-# InvoiceNinja Self Hosted on Debain 8 
+# InvoiceNinja Self Hosted on Debian 8 
 
-InvoiceNinja Self Hosted on Debain 8
+InvoiceNinja Self Hosted on Debian 8
 Deploy Invoice Ninja On Debian 8 Securely:
 
 ## Login as root then Update and install dependencies:
