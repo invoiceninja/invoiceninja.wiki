@@ -1,6 +1,8 @@
 Welcome to the Invoice Ninja wiki!
 
-Please add anything you think may be helpful to others, we'll try to organize as we go. 
+# Release Notes
+
+[v5.3.74](https://github.com/invoiceninja/invoiceninja/wiki/Release-notes#v5374) A new self updater
 
 # Self Hosting Install Instructions: <br>
 1. [Debian 8 (Jessie)](https://github.com/invoiceninja/invoiceninja/wiki/v4-Installation#invoiceninja-self-hosted-on-debian-8) <br>
