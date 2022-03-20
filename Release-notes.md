@@ -10,7 +10,7 @@ Ensure all custom messages are displayed on the app
 
 > Fixes for gocardless
 
-All token billing now forces payments into Pending status (previously they were tagged as completed), webhooks will complete the payment if successful
+Token billing now forces payments into Pending status (previously they were tagged as completed), webhooks will complete the payment if successful
 
 > Fixes for index title
 
