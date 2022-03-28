@@ -2,6 +2,7 @@ Welcome to the Invoice Ninja wiki!
 
 # Release Notes
 
+[v5.3.76](https://github.com/invoiceninja/invoiceninja/wiki/Release-notes#v5376) - Features + Bug fixes.<br>
 [v5.3.75](https://github.com/invoiceninja/invoiceninja/wiki/Release-notes#v5375) - Minor Fixes for Contact Registration.<br>
 [v5.3.74](https://github.com/invoiceninja/invoiceninja/wiki/Release-notes#v5374) - Improved self updater.
 
