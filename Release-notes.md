@@ -1,3 +1,24 @@
+# v5.3.78
+
+Fixes for custom messages
+Remove domain verification for apple pay
+Improve client paid to date calculations
+Remove authorize method for SEPA
+Admin Portal - Hosted
+Fixes for fillable fields for company
+Company Transformer fixes
+Fixes for string to array issues with converting variables in public notes
+Triggered actions for Recurring Expenses
+Fixes for task edge cases
+Improve test coverage for triggered actions
+Add line breaks to messages
+Improve formatting of support messages
+Update company defaults
+Flutter implemented WYSIWYG editor
+Fixes for regression in Handler.php
+
+> This regression would cause the system to completely be inoperable, users are encouraged to upgrade directly to 5.3.78 and bypass 5.3.77
+
 # v5.3.77
 
 Remove ->increment() methods
