@@ -1,3 +1,19 @@
+# v5.3.81
+
+Fixes for endless reminders not sending.
+Improve error responses from PayTrace
+Add required fields dialogue for PayTrace
+New and improved PDF viewer!
+
+# v5.3.80
+
+Improve performance for N+1 queries.
+Ensure Gateway fees are correctly added to Paypal transactions.
+Add Webhooks for Projects
+Type fixes for client settings
+Sort Client Statements by Due Date
+Improve logging / error responses from eWay
+
 # v5.3.79
 
 Lots of quality of life improvements in this release. For our Stripe integration we keep the customer details in sync between Invoice Ninja and Stripe.
