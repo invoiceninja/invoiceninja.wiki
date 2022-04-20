@@ -1,6 +1,8 @@
 Welcome to the Invoice Ninja wiki!
 
 # Release Notes
+[v5.3.81](https://github.com/invoiceninja/invoiceninja/wiki/Release-notes#v5381) - Fixes for endless reminders.<br>
+[v5.3.80](https://github.com/invoiceninja/invoiceninja/wiki/Release-notes#v5380) - Fixes for setting types / Paypal gateway fees.<br>
 [v5.3.79](https://github.com/invoiceninja/invoiceninja/wiki/Release-notes#v5379) - Stripe Improvements and bug fixes.<br>
 [v5.3.78](https://github.com/invoiceninja/invoiceninja/wiki/Release-notes#v5378) - Fixes for regressions.<br>
 [v5.3.77](https://github.com/invoiceninja/invoiceninja/wiki/Release-notes#v5377) - Improve memory handling for self update.<br>
