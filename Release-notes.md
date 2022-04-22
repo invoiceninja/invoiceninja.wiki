@@ -1,3 +1,19 @@
+# v5.3.82
+
+**Fixes for regression - incorrect type setting in ClientSettings**
+ - This is a critical bug fix for a regression in v5.3.81 all users are advised to update to .82. We have also included within this release a migration which will fix any corrupt client settings objects.
+
+Fixes for statement date
+Max password length 1000
+Improve bulk email performance
+Type checking
+Fixes for type checks
+Generate idempotency key on the frontend
+Use idempotency key from frontend in payment request body
+Admin Portal - Next
+GoCardless Logging
+
+
 # v5.3.81
 
 Fixes for endless reminders not sending.
