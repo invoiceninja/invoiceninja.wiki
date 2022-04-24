@@ -1,3 +1,6 @@
+# v5.3.83
+**Fixes for regression - auth.net client creation**
+
 # v5.3.82
 
 **Fixes for regression - incorrect type setting in ClientSettings**
