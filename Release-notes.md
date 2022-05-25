@@ -1,3 +1,13 @@
+# v5.3.91
+
+Fixes for validation rules for exports  
+Fixes for data array for migration email  
+Fixes for reports  
+Add logging for google analytics  
+Fixes for mollie  
+Hide @example.com email address  
+UI/UX improvements  
+
 # v5.3.90
 
 Important feature update for users that rely on Stripe ACH payments. We have now implemented their new API which allows for Instant Bank Verifications. Unfortunately their API does not allow instant bank verification on its own, so the micro deposits are still required if a verification alone needs to be performed.
