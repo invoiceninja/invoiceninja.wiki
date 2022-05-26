@@ -1,3 +1,23 @@
+# v5.3.92
+
+This release has several important features.
+
+1. Page numbering is now available on PDFs, to enable this, navigate to Settings > Invoice Design and the bottom you can enable page numbering and there are alignment options available. Currently, page numbers are only available at the bottom margin of the PDF.
+
+2. CSV Exports are now available in Settings > Import|Export
+
+3. Memory improvements for the self updater, this should (hopefully) reduce the memory overhead when performing the self update.
+
+Page numbering with FPDI
+Page numbering trait
+Page numbering for PDFs
+Minor fixes for self updater
+Enable page numbering logic
+Updated dependencies
+Fixes for self hosted setup
+Change requirements for report request
+Fixes for page numbering in previews
+
 # v5.3.91
 
 Fixes for validation rules for exports  
