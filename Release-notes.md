@@ -1,3 +1,9 @@
+# v5.3.93
+
+Big release! We are now bundling our React Web Application (beta) into the releases. 
+
+You can activate the react application by using the .env variable REACT_APP_ENABLED=true
+
 # v5.3.92
 
 This release has several important features.
