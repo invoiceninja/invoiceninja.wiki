@@ -1,3 +1,12 @@
+# v5.3.94
+
+Purchase Orders  
+Adjustments for Stripe Webhooks  
+Configure webhooks on gateway creation  
+Auth.net Level 2 tax data  
+Fixes for bug that sends multiple emails per import  
+Fixes for setting permissions on chrome binary  
+
 # v5.3.93
 
 Big release! We are now bundling our React Web Application (beta) into the releases. 
