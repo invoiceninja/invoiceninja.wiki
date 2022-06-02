@@ -1,6 +1,7 @@
 Welcome to the Invoice Ninja wiki!
 
 # Release Notes
+[v5.3.94](https://github.com/invoiceninja/invoiceninja/wiki/Release-notes#v5394) - UI Redesign / Purchase order stubs <br>
 [v5.3.93](https://github.com/invoiceninja/invoiceninja/wiki/Release-notes#v5393) - React Web Application <br>
 [v5.3.92](https://github.com/invoiceninja/invoiceninja/wiki/Release-notes#v5392) - PDF Page numbering + CSV Exports.<br>
 [v5.3.91](https://github.com/invoiceninja/invoiceninja/wiki/Release-notes#v5391) - UI/UX Improvements.<br>
