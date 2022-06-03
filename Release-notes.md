@@ -1,3 +1,10 @@
+# v5.3.95
+
+Revert zip package  
+Minor fixes for exports  
+Fixes for email images in outlook  
+Improve quality of email formatting for outlook  
+
 # v5.3.94
 
 Purchase Orders  
