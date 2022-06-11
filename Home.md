@@ -1,6 +1,7 @@
 Welcome to the Invoice Ninja wiki!
 
 # Release Notes
+[v5.3.99](https://github.com/invoiceninja/invoiceninja/wiki/Release-notes#v5399) - Quality of life improvements + Bug fixes <br>
 [v5.3.97](https://github.com/invoiceninja/invoiceninja/wiki/Release-notes#v5397) - Purchase Orders - API + Inventory Management <br>
 [v5.3.94](https://github.com/invoiceninja/invoiceninja/wiki/Release-notes#v5394) - UI Redesign / Purchase order stubs <br>
 [v5.3.93](https://github.com/invoiceninja/invoiceninja/wiki/Release-notes#v5393) - React Web Application <br>
