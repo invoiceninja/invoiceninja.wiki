@@ -1,3 +1,11 @@
+# v5.3.100
+Add Vendor guard
+Map vendors api routes
+Vendor route file
+Add Microsoft provider for oauth
+Install Apple driver for socialite
+Minor fixes for client portal badges
+
 # v5.3.99
 
 Lots of small quality of life improvements in this release! Now if you view the client portal as an admin, you can view any object without triggering the "viewed" status of a invoice/quote/credit.
