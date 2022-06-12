@@ -1,10 +1,11 @@
 # v5.3.100
-Add Vendor guard
-Map vendors api routes
-Vendor route file
-Add Microsoft provider for oauth
-Install Apple driver for socialite
-Minor fixes for client portal badges
+
+Add Vendor guard  
+Map vendors api routes  
+Vendor route file  
+Add Microsoft provider for oauth  
+Install Apple driver for socialite  
+Minor fixes for client portal badges  
 
 # v5.3.99
 
