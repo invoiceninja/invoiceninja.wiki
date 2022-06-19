@@ -1,3 +1,15 @@
+# v5.4.4
+
+Important release for new users. Some supported databases do not have a "json" column, so we instead use a mediumText column.
+
+Fixes for reminders when no due date is set
+Add dedicated :MONTHYEAR reserved keyword
+Ensure we save auto_bill_tries
+Updates for hosted platform
+Minor fixes for bcc's
+Add logging for payment intents
+Fixes for migrations with incompatible types
+
 # v5.4.0
 
 This is a _big_ release.
