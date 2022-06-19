@@ -1,6 +1,7 @@
 Welcome to the Invoice Ninja wiki!
 
 # Release Notes
+[v5.4.4](https://github.com/invoiceninja/invoiceninja/wiki/Release-notes#v544) - Fixes for incompatible database types. <br>
 [v5.4.0](https://github.com/invoiceninja/invoiceninja/wiki/Release-notes#v540) - Self updater improvement, React Web App + Checkout.com refactor <br>
 [v5.3.100](https://github.com/invoiceninja/invoiceninja/wiki/Release-notes#v53100) - Bug fixes <br>
 [v5.3.99](https://github.com/invoiceninja/invoiceninja/wiki/Release-notes#v5399) - Quality of life improvements + Bug fixes <br>
