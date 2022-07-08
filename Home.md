@@ -1,6 +1,7 @@
 Welcome to the Invoice Ninja wiki!
 
 # Release Notes
+[v5.4.9](https://github.com/invoiceninja/invoiceninja/wiki/Release-notes#v549) - Purchase Order -> Inventory -> Expense <br>
 [v5.4.5](https://github.com/invoiceninja/invoiceninja/wiki/Release-notes#v545) - Forte Payment Gateway, Swiss QR Codes + more <br>
 [v5.4.4](https://github.com/invoiceninja/invoiceninja/wiki/Release-notes#v544) - Fixes for incompatible database types. <br>
 [v5.4.0](https://github.com/invoiceninja/invoiceninja/wiki/Release-notes#v540) - Self updater improvement, React Web App + Checkout.com refactor <br>
