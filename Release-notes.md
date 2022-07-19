@@ -1,3 +1,12 @@
+# v5.4.11
+
+Update Stripe responses for redirect_status
+Minor fixes for stripe
+Fixes for purging company data
+Fixes for invoice status if balance changes to negative
+Fixes for task relations
+
+
 # v5.4.9
 
 This release completes our Purchase Order feature with end to end inventory management. Purchase orders can also be converted to an expense.
