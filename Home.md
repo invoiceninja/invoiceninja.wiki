@@ -1,6 +1,8 @@
 Welcome to the Invoice Ninja wiki!
 
 # Release Notes
+[v5.4.12](https://github.com/invoiceninja/invoiceninja/wiki/Release-notes#v5412) - Client portal improvements + prep for v5.5 <br>
+[v5.4.11](https://github.com/invoiceninja/invoiceninja/wiki/Release-notes#v5411) - Minor fixes <br>
 [v5.4.10](https://github.com/invoiceninja/invoiceninja/wiki/Release-notes#v5410) - Fixes for Stripe <br>
 [v5.4.9](https://github.com/invoiceninja/invoiceninja/wiki/Release-notes#v549) - Purchase Order -> Inventory -> Expense <br>
 [v5.4.5](https://github.com/invoiceninja/invoiceninja/wiki/Release-notes#v545) - Forte Payment Gateway, Swiss QR Codes + more <br>
