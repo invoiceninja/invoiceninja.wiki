@@ -1,6 +1,7 @@
 Welcome to the Invoice Ninja wiki!
 
 # Release Notes
+[v5.5.0](https://github.com/invoiceninja/invoiceninja/wiki/Release-notes#v550) - 5.5 Major Release PHP 8.1 <br>
 [v5.4.12](https://github.com/invoiceninja/invoiceninja/wiki/Release-notes#v5412) - Client portal improvements + prep for v5.5 <br>
 [v5.4.11](https://github.com/invoiceninja/invoiceninja/wiki/Release-notes#v5411) - Minor fixes <br>
 [v5.4.10](https://github.com/invoiceninja/invoiceninja/wiki/Release-notes#v5410) - Fixes for Stripe <br>
