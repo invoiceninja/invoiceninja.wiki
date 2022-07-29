@@ -1,3 +1,26 @@
+# v5.5.3
+
+Minor fixes overall, bug fixes for vendor documents not displaying in Portal. DB Performance improvements for eager loading
+
+Fixes for subscriptions - allow currency id to be passed through
+Add enabled_expense_tax_rates
+Fixes for BPP in subscriptions
+The "with" filter for the QueryFilters
+Define "with_property" for ProductFilters
+Fixes for tests
+Improve efficiency of queries relying on Country
+Fixes for livewire
+Fixes for Twilio
+Fixes for settings purchase order designs
+Minor fixes for check data
+Fixes for vendor documents
+Vendor documents
+Fixes for emails - remove mime types
+Rebasing commits from v5-develop
+Fixes for multidb + twilio
+Integrate twilio
+Fixes for lock
+
 # v5.5.0
 
 **Release notes for v5.5**
