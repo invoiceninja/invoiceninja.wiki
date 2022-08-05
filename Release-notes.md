@@ -1,3 +1,7 @@
+# v5.5.7
+
+General improvements and bug fixes.
+
 # v5.5.3
 
 Minor fixes overall, bug fixes for vendor documents not displaying in Portal. DB Performance improvements for eager loading
