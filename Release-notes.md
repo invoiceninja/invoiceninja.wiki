@@ -1,3 +1,14 @@
+# v5.5.10
+
+Additional checks for checkout.com
+Add missing fields for activity transformer
+Paytrace cleanup
+Improve subscription currencies
+Convert quote to project
+Convert quote to project tests
+Refund feature added for Forte Payment Gateway @kishanmnpatel
+UI Dashboard improvements
+
 # v5.5.9
 
 General improvements and minor bug fixes in this release. Thanks for everyones contributions to reporting and patching.
