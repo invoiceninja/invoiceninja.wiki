@@ -1,6 +1,7 @@
 Welcome to the Invoice Ninja wiki!
 
 # Release Notes
+[v5.5.10](https://github.com/invoiceninja/invoiceninja/wiki/Release-notes#v5510) - General improvements and bug fixes<br>
 [v5.5.9](https://github.com/invoiceninja/invoiceninja/wiki/Release-notes#v559) - General improvements and bug fixes<br>
 [v5.5.7](https://github.com/invoiceninja/invoiceninja/wiki/Release-notes#v557) - General improvements and bug fixes<br>
 [v5.5.3](https://github.com/invoiceninja/invoiceninja/wiki/Release-notes#v553) - Minor fixes + Performance improvements <br>
