@@ -1,5 +1,12 @@
 # v5.5.10
 
+Psalm Cleanup.
+Fixes for ZOHO imports.
+Portuguese translations updated.
+Fixes for Postmark delivery.
+
+# v5.5.10
+
 Additional checks for checkout.com
 Add missing fields for activity transformer
 Paytrace cleanup
