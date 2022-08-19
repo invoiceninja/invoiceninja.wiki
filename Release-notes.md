@@ -1,3 +1,15 @@
+# v5.5.12
+
+Add validation for task time logs
+Fixes for single route actions
+Fixes for base path for canvas kit
+Fixes for showing fees in both the product and tax tables
+Change the order of email filters
+Tests for deleting an invoice
+Fixes for edge case when deleting an invoice with a partial payment
+Clean up for tests
+Remove snappdf download from composer script to reduce release file size 
+
 # v5.5.10
 
 Psalm Cleanup.
