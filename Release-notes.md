@@ -41,33 +41,33 @@ Improve query efficiency
 
 # v5.5.12
 
-Add validation for task time logs
-Fixes for single route actions
-Fixes for base path for canvas kit
-Fixes for showing fees in both the product and tax tables
-Change the order of email filters
-Tests for deleting an invoice
-Fixes for edge case when deleting an invoice with a partial payment
-Clean up for tests
-Remove snappdf download from composer script to reduce release file size 
+Add validation for task time logs  
+Fixes for single route actions  
+Fixes for base path for canvas kit  
+Fixes for showing fees in both the product and tax tables  
+Change the order of email filters  
+Tests for deleting an invoice    
+Fixes for edge case when deleting an invoice with a partial payment  
+Clean up for tests  
+Remove snappdf download from composer script to reduce release file size  
 
 # v5.5.10
 
-Psalm Cleanup.
-Fixes for ZOHO imports.
-Portuguese translations updated.
-Fixes for Postmark delivery.
+Psalm Cleanup.  
+Fixes for ZOHO imports.  
+Portuguese translations updated.  
+Fixes for Postmark delivery.  
 
 # v5.5.10
 
-Additional checks for checkout.com
-Add missing fields for activity transformer
-Paytrace cleanup
-Improve subscription currencies
-Convert quote to project
-Convert quote to project tests
-Refund feature added for Forte Payment Gateway @kishanmnpatel
-UI Dashboard improvements
+Additional checks for checkout.com  
+Add missing fields for activity transformer  
+Paytrace cleanup  
+Improve subscription currencies  
+Convert quote to project  
+Convert quote to project tests  
+Refund feature added for Forte Payment Gateway @kishanmnpatel  
+UI Dashboard improvements  
 
 # v5.5.9
 
