@@ -1,7 +1,8 @@
 Welcome to the Invoice Ninja wiki!
 
 # Release Notes
-[v5.5.17](https://github.com/invoiceninja/invoiceninja/wiki/Release-notes#v5512) - Query performance improvements<br>
+[v5.5.18](https://github.com/invoiceninja/invoiceninja/wiki/Release-notes#v5518) - Query performance improvements<br>
+[v5.5.17](https://github.com/invoiceninja/invoiceninja/wiki/Release-notes#v5517) - Query performance improvements<br>
 [v5.5.12](https://github.com/invoiceninja/invoiceninja/wiki/Release-notes#v5512) - Remove snappdf from release file<br>
 [v5.5.11](https://github.com/invoiceninja/invoiceninja/wiki/Release-notes#v5511) - General improvements and bug fixes<br>
 [v5.5.10](https://github.com/invoiceninja/invoiceninja/wiki/Release-notes#v5510) - General improvements and bug fixes<br>
