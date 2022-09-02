@@ -1,3 +1,17 @@
+# v5.5.19
+
+Stripe Imports: Check for valid bank account property before attempting to iterate
+Set required fields to lazy
+Refactor for switch plans
+Better logging around setLateFee()
+Better logging around setLateFee()
+Fresh client prior to updating
+Update project name to just project for label
+Add option to send payment email when invoice has been marked as paid
+Fixes for canvaskit path
+Fixes for inventory notifications
+
+
 # v5.5.18
 
 Minor fixes for invitation in view portal  
