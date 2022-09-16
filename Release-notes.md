@@ -1,3 +1,14 @@
+# v5.5.23
+
+Fixes for send now functionality of recurring invoice  
+Single root element for wepay signups  
+Fixes for single root - Livewire  
+Update resources to defer  
+Minor fixes for client portal queries  
+Optimize css bundles  
+Fixes for tests  
+If blank exchange rate is sent, force 1  
+
 # v5.5.22
 
 Configuration for in app purchases  
