@@ -1,3 +1,16 @@
+# 5.5.24
+
+Working on hosted upgrades  
+Improve trial page  
+Increase backoff period  
+Force company currency for purchase orders  
+Ensure we do not remove gateway fee prematurely  
+Fixes for payment layouts (Regression)  
+Exclude canvaskit path for hosted  
+Implement 3DS for Braintree  
+Fixes for seeders  
+Fixes for checkout.com customer request class  
+
 # v5.5.23
 
 Fixes for send now functionality of recurring invoice  
