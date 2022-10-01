@@ -1,3 +1,16 @@
+# 5.5.25
+
+Minor fixes for stripe imports  
+Do not serialize company after migration  
+Put in checks for client filters  
+Show labels of custom fields in registration form  
+Remove direct google URLs  
+Minor fixes for QR Code generation for live previews  
+Improve livewire performance with Defer  
+Fixes for sms verification list  
+Minor fixes for Stripe ACH Verifications  
+Fixes for wepay  
+
 # 5.5.24
 
 Working on hosted upgrades  
