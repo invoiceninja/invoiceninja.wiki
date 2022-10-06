@@ -2,6 +2,7 @@ Welcome to the Invoice Ninja wiki!
 
 # Release Notes
 
+[v5.5.28](https://github.com/invoiceninja/invoiceninja/wiki/Release-notes#v5528) - Database performance improvements and minor fixes<br>
 [v5.5.26](https://github.com/invoiceninja/invoiceninja/wiki/Release-notes#v5526) - Database performance improvements<br>
 [v5.5.25](https://github.com/invoiceninja/invoiceninja/wiki/Release-notes#v5525) - Remove direct google font URLs<br>
 [v5.5.24](https://github.com/invoiceninja/invoiceninja/wiki/Release-notes#v5524) - Fixes for regression in online payments<br>
