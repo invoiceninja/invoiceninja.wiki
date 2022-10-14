@@ -1,3 +1,20 @@
+# 5.5.32
+
+Fixes for purge client  
+Add Preloader  
+Fixes for document indexing  
+Fixes for indexes  
+Add to fillable  
+Fixes for storage paths in self host  
+Clean up for preload  
+Minor fixes for recurring invoices  
+Handle invoices going from zero balance to positive balance  
+Fixes for refund activity notes  
+Minor fixes for filters  
+Minor changes for setup intents  
+Minor fixes for check data  
+
+
 # 5.5.28
 
 Add key to account transformer  
