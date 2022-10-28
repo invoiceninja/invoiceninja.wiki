@@ -1,3 +1,7 @@
+# 5.5.35
+Fixes for handling restoring a deleted invoice  
+Fixes for settings checks 
+
 # 5.5.33
 
 This release contains our bank integration. With this integration you will be able to use a data service provider such as Yodlee to import your bank feeds directly into Invoice Ninja. In the next release we will also be exposing the ability to upload a .csv file with your bank feeds.
