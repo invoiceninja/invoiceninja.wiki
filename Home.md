@@ -1,6 +1,7 @@
 Welcome to the Invoice Ninja wiki!
 
 # Release Notes
+[v5.5.35](https://github.com/invoiceninja/invoiceninja/wiki/Release-notes#v5535) - Minor fixes<br>
 [v5.5.33](https://github.com/invoiceninja/invoiceninja/wiki/Release-notes#v5533) - Bank Feeds / Transactions<br>
 [v5.5.32](https://github.com/invoiceninja/invoiceninja/wiki/Release-notes#v5532) - Added functionality for Preloading PHP<br>
 [v5.5.28](https://github.com/invoiceninja/invoiceninja/wiki/Release-notes#v5528) - Database performance improvements and minor fixes<br>
