@@ -1,3 +1,8 @@
+# 5.5.36
+Fixes for Swiss QR  
+Remove inventory adjustments when deleting a invoice  
+Remove RFC requirements for email on setup  
+
 # 5.5.35
 Fixes for handling restoring a deleted invoice  
 Fixes for settings checks 
