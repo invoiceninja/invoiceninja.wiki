@@ -1,3 +1,18 @@
+# 5.5.40
+
+Process Invoice Numbers which includes letters  
+Flip the request requirements  
+Save default terms/footers  
+Allow different mail from / mail name for multi company mailers  
+Patch for 2FA Verification  
+Triggered actions for Credits / Quotes  
+Expired quote notifications  
+Fixes for uses_inclusive_taxes with recurring invoices  
+Fixes for bank transaction imports  
+Reset event delay  
+New Design  
+Update Readme 
+
 # 5.5.38
 Allow individual SMTP per company  
 Add verified phone number flag  
