@@ -1,7 +1,8 @@
 Welcome to the Invoice Ninja wiki!
 
 # Release Notes
-[v5.5.40](https://github.com/invoiceninja/invoiceninja/wiki/Release-notes#v5538) - General Improvements<br>
+[v5.5.41](https://github.com/invoiceninja/invoiceninja/wiki/Release-notes#v5541) - New Design + design improvements<br>
+[v5.5.40](https://github.com/invoiceninja/invoiceninja/wiki/Release-notes#v5540) - General Improvements<br>
 [v5.5.38](https://github.com/invoiceninja/invoiceninja/wiki/Release-notes#v5538) - Allow individual SMTP per company<br>
 [v5.5.37](https://github.com/invoiceninja/invoiceninja/wiki/Release-notes#v5537) - Minor fixes for setup.<br>
 [v5.5.36](https://github.com/invoiceninja/invoiceninja/wiki/Release-notes#v5536) - Remove email RFC/DNS from setup<br>
