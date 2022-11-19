@@ -1,3 +1,28 @@
+# 5.5.41
+
+This release contains lots of fixes for design layouts, particularly improvements when pages overflow. 
+
+We have also added a new design - Calm.
+
+Also for designs, we now have a new variable $status_logo which will display a PAID css overlay when the invoice has been tagged as paid.
+
+----
+Add a new design - Calm  
+Fix migrations for new invoice design  
+Fixes for gocardless events  
+Prevent deleted/archived/completed transactions from being re-converted  
+Fixes for bank transaction tests  
+Fixes for playful design  
+Stubs for search authorize.net  
+Fixes for gocardless delayed instant bank payment notification:  
+Add a Paid CSS Overlay to invoice designs using the variable $status_logo  
+Late fee tests  
+Tests for recurring invoice variables  
+Minor fixes for date range calculation for :WEEK  
+Fixes for Fortre payment driver and where no service fees are applicable  
+Clean input for custom css  
+Implement additional filters for list views  
+
 # 5.5.40
 
 Process Invoice Numbers which includes letters  
