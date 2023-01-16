@@ -1,6 +1,11 @@
 Welcome to the Invoice Ninja wiki!
 
 # Release Notes
+
+please find all release notes here moving forward
+
+https://github.com/invoiceninja/invoiceninja/releases
+
 [v5.5.48](https://github.com/invoiceninja/invoiceninja/releases/tag/v5.5.48) - Stripe Klarna + Matomo  
 [v5.5.44](https://github.com/invoiceninja/invoiceninja/wiki/Release-notes#v5544) - Fixes for expense categories no sticking.<br>
 [v5.5.43](https://github.com/invoiceninja/invoiceninja/wiki/Release-notes#v5543) - Fixes for Stripe payment intents<br>
