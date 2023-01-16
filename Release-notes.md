@@ -1,3 +1,7 @@
+Releases now moved here:
+
+https://github.com/invoiceninja/invoiceninja/releases
+
 # 5.5.44
 
 This is another significant release. Fixes include attaching PDFs as data object rather than files.   
